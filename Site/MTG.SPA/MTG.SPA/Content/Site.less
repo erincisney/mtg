@@ -1,0 +1,53 @@
+﻿@black: #200000;
+@secondary-color: #f89b2b;
+
+@font-face {
+  font-family: 'AvenirStd45Bold';
+  src: url('Avenir_STD45Book.eot'); /* IE9 Compat Modes */
+  src: url('Avenir_STD45Book.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+       url('Avenir_STD45Book.woff2') format('woff2'), /* Super Modern Browsers */
+       url('Avenir_STD45Book.woff') format('woff'), /* Pretty Modern Browsers */
+       url('Avenir_STD45Book.ttf')  format('truetype'), /* Safari, Android, iOS */
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    color: @black;
+    font-family: 'AvenirStd45Bold', Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+header {
+    #logo {
+        float: left;
+        margin-right: 6%;
+        > img {
+            width: 250px;
+        }
+    }
+    nav {
+        float: left;
+        margin-top: 35px;
+        width: 75%;
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            li {
+                float: left;
+                padding-right: 6%;
+                a {
+                    text-decoration: none;
+                    text-transform: uppercase;
+                    color: inherit;
+                    font-size: 2.0em;
+                    &:hover {
+                        text-decoration: none;
+                        color: @secondary-color;
+                    }
+                }
+            }
+        }
+    }
+}

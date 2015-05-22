@@ -1,4 +1,5 @@
-﻿using System.Web;
+﻿using BundleTransformer.Core.Transformers;
+using System.Web;
 using System.Web.Optimization;
 
 namespace MTG.SPA
@@ -8,12 +9,20 @@ namespace MTG.SPA
         // For more information on bundling, visit http://go.microsoft.com/fwlink/?LinkId=301862
         public static void RegisterBundles(BundleCollection bundles)
         {
-            bundles.Add(new StyleBundle("~/Content/css")
-                .Include("~/Content/bootstrap.css"));
+            AddStylesBundles(bundles);
 
             bundles.Add(new ScriptBundle("~/bundles/mtg")
                 .IncludeDirectory("~/Scripts/Controllers", "*.js")
                 .Include("~/Scripts/mtg.js"));
         }
+
+        public static void AddStylesBundles(BundleCollection bundles)
+        {
+            var bundle = new StyleBundle("~/Content/css");
+            bundle.Include("~/Content/Site.less");
+            bundle.Transforms.Add(new CssTransformer());
+            bundle.Transforms.Add(new CssMinify());
+            bundles.Add(bundle);
+        }    
     }
 }
