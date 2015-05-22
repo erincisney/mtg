@@ -140,7 +140,7 @@
   <ItemGroup>
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
-    <None Include="Content\Site.less" />
+    <Content Include="Content\Site.less" />
     <Content Include="Images\MTG_outlines.png" />
     <Content Include="Images\MTG_tricolor.png" />
     <Content Include="Scripts\Controllers\LandingPageController.js" />
@@ -163,6 +163,7 @@
     <Content Include="Fonts\Avenir_STD45Book.ttf" />
     <Content Include="Fonts\Avenir_STD45Book.woff" />
     <Content Include="Fonts\Avenir_STD45Book.woff2" />
+    <None Include="Properties\PublishProfiles\Default.pubxml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Models\" />
