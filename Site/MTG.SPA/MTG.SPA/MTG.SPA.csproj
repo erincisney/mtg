@@ -139,9 +139,9 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="favicon.ico" />
-    <Content Include="fonts\glyphicons-halflings-regular.svg" />
     <Content Include="Global.asax" />
     <None Include="Content\Site.less" />
+    <Content Include="Images\MTG_outlines.png" />
     <Content Include="Images\MTG_tricolor.png" />
     <Content Include="Scripts\Controllers\LandingPageController.js" />
     <Content Include="Scripts\mtg.js" />
@@ -159,6 +159,10 @@
     <Content Include="Views\Home\Index.cshtml" />
     <Content Include="Views\Page\Shows.cshtml" />
     <Content Include="Views\Page\Bio.cshtml" />
+    <Content Include="Fonts\Avenir_STD45Book.eot" />
+    <Content Include="Fonts\Avenir_STD45Book.ttf" />
+    <Content Include="Fonts\Avenir_STD45Book.woff" />
+    <Content Include="Fonts\Avenir_STD45Book.woff2" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Models\" />
@@ -171,15 +175,6 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Views\Page\Media.cshtml" />
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include="fonts\glyphicons-halflings-regular.woff" />
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include="fonts\glyphicons-halflings-regular.ttf" />
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include="fonts\glyphicons-halflings-regular.eot" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Views\Page\Home.cshtml" />

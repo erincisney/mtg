@@ -10,13 +10,15 @@
 </head>
 <body>
     <header class="clearfix">
-        <div id="logo">
-            <img src="~/Images/MTG_tricolor.png" alt="MeetTheGiant" />
+        <div id="logo" class="clearfix">
+            <a href="/">
+                <img class="top" src="~/Images/MTG_tricolor.png" alt="MeetTheGiant" />
+                <img class="bottom" src="~/Images/MTG_outlines.png" alt="MeetTheGiant" />
+            </a>
         </div>
 
         <nav>
             <ul class="clearfix">
-                <li><a href="/">Home</a></li>
                 <li><a href="/#/music">Music</a></li>
                 <li><a href="/#/media">Media</a></li>
                 <li><a href="/#/shows">Shows</a></li>
@@ -27,8 +29,14 @@
     
 
     <div class="container">
-        <h1>{{$root.title}}</h1>
-        <div ng-view></div>
+        <div id="Content">
+            <h1>{{$root.title}}</h1>
+            <div ng-view class="content-body"></div>
+        </div>
+    </div>
+
+    <div id="AudioBar">
+
     </div>
     
     <script src="//cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.20/angular.min.js"></script>
