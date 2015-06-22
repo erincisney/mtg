@@ -7,6 +7,9 @@
     <title ng-bind="'Meet the Giant - ' + $root.title"></title>
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
     @Styles.Render("~/Content/css")
+
+    <script src="http://code.jquery.com/jquery-1.8.3.min.js"></script>
+    <script type="text/javascript" src="http://stratus.sc/stratus.js"></script>
 </head>
 <body>
     <header class="clearfix">
@@ -36,7 +39,14 @@
     </div>
 
     <div id="AudioBar">
-
+        <script type="text/javascript">
+            $(document).ready(function () {
+                $.stratus({
+                    links: 'https://soundcloud.com/meetthegiant/sets/the-polymer-ep-1-5',
+                    theme: 'http://stratus.sc/themes/dark.css'
+                });
+            });
+        </script>
     </div>
     
     <script src="//cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.20/angular.min.js"></script>
