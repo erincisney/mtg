@@ -95,6 +95,26 @@ header {
         }
     }
 
+    #Social{
+        float: right;
+        padding: 20px 50px 0 0;
+        ul {
+            list-style: none;
+            li {
+                float: right;
+                padding-left: 15px;
+                a {
+                    color: @black;
+                    text-decoration: none;
+                    font-size: 2em;
+                    &:hover {
+                        color: lighten(#000, 40);
+                    }
+                }
+            }
+        }
+    }
+
     nav {
         float: left;
         margin-top: 150px;
@@ -150,13 +170,22 @@ header {
     }
 }
 
-/*#AudioBar {
-    width: 100%;
-    height: 45px;
-    background-color: @black;
-    position: fixed;
-    bottom: 0;
-}*/
+#BlackBoxRelease {
+    margin-bottom: 150px;
+    text-align: center;
+    h1 {
+        border: 0 none;
+        font-size: 2em;
+        margin-bottom: 0;
+    }
+    h3 {
+        margin-top: 10px;
+    }
+    img {
+        width: 100%;
+        margin-top: 30px;
+    }
+}
 
 
 

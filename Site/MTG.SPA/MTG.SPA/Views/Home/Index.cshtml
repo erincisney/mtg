@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title ng-bind="'Meet the Giant - ' + $root.title"></title>
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
     @Styles.Render("~/Content/css")
 
     <script src="http://code.jquery.com/jquery-1.8.3.min.js"></script>
@@ -20,30 +21,40 @@
             </a>
         </div>
 
-        <nav>
+        @*<nav>
             <ul class="clearfix">
                 <li><a href="/#/music">Music</a></li>
                 <li><a href="/#/media">Media</a></li>
                 <li><a href="/#/shows">Shows</a></li>
                 <li><a href="/#/bio">Bio</a></li>
             </ul>
-        </nav>
+        </nav>*@
+
+        <div id="Social" class="clearfix">
+            <ul>
+                <li><a href="https://twitter.com/meetthegiant" target="_blank"><i class="fa fa-twitter-square"></i></a></li>
+                <li><a href="https://www.facebook.com/MeetTheGiant" target="_blank"><i class="fa fa-facebook-square"></i></a></li>
+            </ul>
+        </div>
     </header>
     
 
     <div class="container">
         <div id="Content">
-            <h1>{{$root.title}}</h1>
+            @*<h1>{{$root.title}}</h1>*@
             <div ng-view class="content-body"></div>
         </div>
     </div>
+
+    <!-- Height buffer for audio player so content doesn't get hidden -->
+    <div style="height: 50px;"></div> 
 
     <div id="AudioBar">
         <script type="text/javascript">
             $(document).ready(function () {
                 $.stratus({
                     links: 'https://soundcloud.com/meetthegiant/sets/the-polymer-ep-1-5',
-                    theme: 'http://stratus.sc/themes/dark.css'
+                    theme: 'https://stratus.soundcloud.com/themes/dark.css'
                 });
             });
         </script>
