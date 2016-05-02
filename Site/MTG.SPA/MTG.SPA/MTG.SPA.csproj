@@ -142,9 +142,13 @@
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
     <Content Include="Content\Site.less" />
+    <Content Include="Images\amazon-logo.png" />
     <Content Include="Images\BlackBoxVidStill.jpg" />
+    <Content Include="Images\google-play-logo.png" />
+    <Content Include="Images\link-badge-itunes.png" />
     <Content Include="Images\MTG_outlines.png" />
     <Content Include="Images\MTG_tricolor.png" />
+    <Content Include="Images\spotify-logo.png" />
     <Content Include="Scripts\Controllers\LandingPageController.js" />
     <Content Include="Scripts\mtg.js" />
     <Content Include="Scripts\_references.js" />
