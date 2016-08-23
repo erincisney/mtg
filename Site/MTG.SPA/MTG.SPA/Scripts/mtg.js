@@ -20,6 +20,10 @@ var configFunction = function ($routeProvider) {
             templateUrl: 'p/shows',
             title: 'Shows'
         })
+        .when('/reel', {
+          templateUrl: 'p/reel',
+          title: 'Reel'
+        })
         .when('/bio', {
             templateUrl: 'p/bio',
             title: 'Bio'
