@@ -1,0 +1,511 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"life",
+				"Lifestyle"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "index.htm",
+			"settings":
+			{
+				"buffer_size": 1961,
+				"encoding": "UTF-8 with BOM",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "/C/wtec.git/MTG/Site/MTG.SPA/MTG.SPA/Views/Home/Index.cshtml",
+			"settings":
+			{
+				"buffer_size": 2870,
+				"encoding": "UTF-8 with BOM",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "/C/wtec.git/MTG/Site/MTG.SPA/MTG.SPA/Content/Site.less",
+			"settings":
+			{
+				"buffer_size": 5279,
+				"encoding": "UTF-8 with BOM",
+				"line_ending": "Windows"
+			}
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 236.0,
+		"last_filter": "Json",
+		"selected_items":
+		[
+			[
+				"Json",
+				"Indent JSON"
+			],
+			[
+				"Xml",
+				"Indent XML"
+			],
+			[
+				"jSON",
+				"Indent JSON"
+			],
+			[
+				"Html",
+				"HTMLBeautify"
+			],
+			[
+				"json",
+				"Indent JSON"
+			],
+			[
+				"XML",
+				"Indent XML"
+			],
+			[
+				"",
+				"Indent XML"
+			],
+			[
+				"Install",
+				"Package Control: Install Package"
+			],
+			[
+				"xml",
+				"xml2json pretty"
+			],
+			[
+				"install",
+				"Package Control: Install Package"
+			],
+			[
+				"Inde",
+				"Indent XML"
+			],
+			[
+				"INstall",
+				"Package Control: Install Package"
+			]
+		],
+		"width": 444.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/C/wtec.git/MTG/Site/MTG.2"
+	],
+	"file_history":
+	[
+		"/C/wtec.git/MTG/Site/MTG.2/mtg-2.sublime-project",
+		"/C/Windows/System32/drivers/etc/hosts",
+		"/C/ciztek.git/ffc/Docs/ShopifyCredentials.txt",
+		"/C/wtec.git/S1Data/Dev/S1.Tests/S1.Tests.csproj",
+		"/C/www/Brandsource/ftproot/ingrammicroEDI/INVOICE_00918_2018_02_23-01-04-18.txt",
+		"/C/Users/e_cis/Downloads/FastCash_Suppliers.txt",
+		"/C/wtec.git/NationwideExchange/Dev/NMG.Exchange.Web/Web.Release.config",
+		"/C/Users/e_cis/Downloads/IMportTest.csv",
+		"/C/wtec.git/Singularity/Code/Singularity.Admin.Api/Web.config",
+		"/C/Users/e_cis/Downloads/Web.config",
+		"/C/Users/e_cis/Downloads/AA_DealerApplication_TnC.txt",
+		"/C/Users/e_cis/Downloads/ALL ITEMS ATTRIBUTES.csv",
+		"/C/wtec.git/Brandsource/AVB_Web/OMS/Web.config",
+		"/C/wtec.git/Brandsource/AVB_Binary/FastCashCatalogLoader/bin/Debug/Inbound/Speed Queen 2018 Summit Fash Cashv2.csv",
+		"/C/Users/e_cis/Downloads/OrderTrackingTesting/OrderTrackingTesting/OrderTrackingResponsesBeforeHotfix/PRODresponse41LPQM4.txt",
+		"/C/Users/e_cis/Downloads/EW_267012_OrderTrackingResponse.xml",
+		"/C/Users/e_cis/Downloads/IM_CorrectOrderTrackingResponse.xml",
+		"/C/Users/e_cis/Downloads/OrderTrackingTesting/OrderTrackingTesting/OrderTrackingResponsesAfterHotfix/DEVresponse41LPQM4.txt",
+		"/C/ciztek.git/ffc/Code/FFC.Shopify/FFC.Shopify.DataImport/published/appsettings.json",
+		"/C/Users/e_cis/Downloads/OrderTrackingTesting/OrderTrackingTesting/OrderTrackingResponsesAfterHotfix/DEVresponse3047479.txt",
+		"/C/Users/e_cis/Downloads/OrderTrackingTesting/OrderTrackingTesting/OrderTrackingResponsesAfterHotfix/DEVresponse3048514.txt",
+		"/C/Users/e_cis/Downloads/OrderTrackingTesting/OrderTrackingTesting/OrderTrackingResponsesAfterHotfix/DEVresponse3048909.txt",
+		"/C/Users/e_cis/Downloads/OrderTrackingTesting/OrderTrackingTesting/OrderTrackingResponsesAfterHotfix/DEVresponse6001109.txt",
+		"/C/Users/e_cis/Downloads/OrderTrackingTesting/OrderTrackingTesting/OrderTrackingResponsesAfterHotfix/DEVresponse6001457.txt",
+		"/C/Users/e_cis/Downloads/OrderTrackingTesting/OrderTrackingTesting/OrderTrackingResponsesAfterHotfix/DEVresponse6002580.txt",
+		"/C/Users/e_cis/Downloads/Supplier.txt",
+		"/C/Users/e_cis/Downloads/FFC_WebSkus.txt",
+		"/C/Users/e_cis/Downloads/Vinyl/Meet the Giant -- Meet the Giant -- Cue Sheet A.txt",
+		"/C/Users/e_cis/Downloads/Vinyl/Meet the Giant -- Meet the Giant -- Cue Sheet B.txt",
+		"/C/ciztek.git/ffc/Code/FFC.Shopify/Logs/20180209/ShopifyDataImporter.20180209.log",
+		"/C/Users/e_cis/Downloads/godaddy.html",
+		"/C/wtec.git/Singularity/Code/Docs/ConfigFiles/ApiClientsJson.config",
+		"/C/wtec.git/Buyfabrics/Docs/BuyFabrics_Keys.txt",
+		"/C/wtec.git/Singularity/Published/Release/API.Consumer/bin/Singularity.Admin.Api.dll.config",
+		"/C/wtec.git/Singularity/Published/Release/API.Consumer/bin/Singularity.Api.Dtos.dll.config",
+		"/C/wtec.git/S1Data/Dev/S1.Core/S1Config.cs",
+		"/C/wtec.git/S1Data/Dev/S1.Core/ClientSettings.cs",
+		"/C/wtec.git/S1Data/Dev/Dockerfile",
+		"/C/wtec.git/S1Data/Dev/buildscripts/deploy.sh",
+		"/C/wtec.git/S1Data/Dev/S1.API/config.json",
+		"/C/wtec.git/S1Data/Dev/S1.Core/Models/Product.cs",
+		"/C/wtec.git/S1Data/Dev/S1.Tests/ProductTest.cs",
+		"/C/wtec.git/S1Data/Docs/Keys.txt",
+		"/C/wtec.git/S1Data/Dev/S1.Core/config.json",
+		"/C/Users/e_cis/Downloads/S1.ftpscertificate.2018.cer.txt",
+		"/C/Users/e_cis/Downloads/S1.ftpscertificate.2018.txt",
+		"/C/wtec.git/Singularity/Code/Singularity.Quickbooks/Docs/VL-SystemAccess.txt",
+		"/C/ciztek.git/ffc/Code/FFC.Shopify/Logs/20180202/ShopifyDataImporter.20180202.log",
+		"/C/Users/e_cis/Downloads/Obsolete_Inactive_Items.txt",
+		"/C/Users/e_cis/OneDrive/WTEC/MTG/GenericBookingEmail.txt",
+		"/C/ciztek.git/ffc/Code/FFC.Shopify/FFC.Shopify.DataImport/published/FFC.Shopify.DataImport.deps.json",
+		"/C/ciztek.git/ffc/Code/FFC.Shopify/FFC.Shopify.DataImport/published/FFC.Shopify.DataImport.runtimeconfig.json",
+		"/C/Users/e_cis/Desktop/FFC.Shopify/FFC.Shopify.DataImport.runtimeconfig.json",
+		"/C/Users/e_cis/Desktop/FFC.Shopify/FFC.Shopify.DataImport.runtimeconfig.dev.json",
+		"/C/Users/e_cis/Desktop/FFC.Shopify/FFC.Shopify.DataImport.deps.json",
+		"/C/wtec.git/Singularity/Docs/Keys/WebApp001.pem",
+		"/C/Users/e_cis/Downloads/EW_267012_OrderTrackingRequest.xml",
+		"/C/Users/e_cis/Desktop/customer.json",
+		"/C/wtec.git/S1Data/Dev/buildenv_dockerimage/Dockerfile",
+		"/C/wtec.git/S1Data/imagedefinitions.json",
+		"/C/Users/e_cis/Downloads/O'RourkeProductImportTool.20180125.log",
+		"/C/wtec.git/S1Data/Dev/buildenv_dockerimage/dockerd-entrypoint.sh",
+		"/C/wtec.git/S1Data/.gitignore",
+		"/C/Users/e_cis/AppData/Local/Temp/Temp2_redis-geo-master.zip/redis-geo-master/.travis.yml",
+		"/C/wtec.git/S1Data/Dev/S1.Tests.bkp/bin/Debug/netstandard2.0/S1.Tests.deps.json",
+		"/C/wtec.git/S1Data/Dev/S1.Core.bkp/bin/Debug/netstandard2.0/S1.Core.deps.json",
+		"/C/Users/e_cis/Downloads/aws-codebuild-docker-images-master/aws-codebuild-docker-images-master/ubuntu/dot-net/core-2/dockerd-entrypoint.sh",
+		"/C/Users/e_cis/Downloads/aws-codebuild-docker-images-master/aws-codebuild-docker-images-master/ubuntu/dot-net/core-2/Dockerfile",
+		"/C/wtec.git/S1Data/Dev/buildspec.yml",
+		"/C/Users/e_cis/AppData/Local/Temp/Temp1_redis-geo-master.zip/redis-geo-master/.travis.yml",
+		"/C/wtec.git/S1Data/Dev/buildscripts/deploy-envs.sh",
+		"/C/wtec.git/S1Data/Dev/buildscripts/task-definition.json",
+		"/C/wtec.git/S1Data/Dev/buildscripts/build.sh",
+		"/C/Users/e_cis/Downloads/CategoryProducts-60-off-fabric-sale-til-january-29-2018-only.csv",
+		"/C/wtec.git/S1Data/Dev/.travis.yml",
+		"/C/Users/e_cis/AppData/Local/Temp/Temp1_redis-geo-master.zip/redis-geo-master/Dockerfile",
+		"/C/wtec.git/S1Data/Dev/S1.API/Dockerfile",
+		"/C/wtec.git/S1Data/Dev/S1.API/Properties/launchSettings.json",
+		"/C/wtec.git/S1Data/Dev/deploy-envs.sh",
+		"/C/wtec.git/S1Data/Docs/S1Data_AWS_KeyPair.pem",
+		"/C/wtec.git/S1-Data/Docs/Keys.txt",
+		"/C/wtec.git/S1-Data/buildspec.yml",
+		"/C/wtec.git/S1-Data/Dev/S1.API/build_output/web.config",
+		"/C/wtec.git/S1-Data/Dev/S1.API/bin/release/netcoreapp2.0/S1.API.deps.json",
+		"/C/wtec.git/S1-Data/appspec.yml",
+		"/C/wtec.git/S1-Data/scripts/virtualhost.conf",
+		"/C/wtec.git/S1-Data/scripts/stop_service",
+		"/C/wtec.git/S1-Data/scripts/start_service",
+		"/C/wtec.git/S1-Data/scripts/remove_application",
+		"/C/wtec.git/S1-Data/scripts/install_httpd",
+		"/C/wtec.git/S1-Data/scripts/install_dotnetcore",
+		"/C/wtec.git/S1-Data/README.md",
+		"/C/wtec.git/S1Data/Dev/S1Data.sln.DotSettings",
+		"/C/Users/e_cis/Desktop/FactsOrdersSubmit_20180109071204.xml",
+		"/C/Users/e_cis/Desktop/FactsOrder_2563.xml",
+		"/C/ciztek.git/ffc/Code/FFC.Shopify/FFC.Shopify.Common/Models/Product.cs",
+		"/C/wtec.git/S1Data/Dev/S1.Core/S1.Core.csproj",
+		"/C/wtec.git/S1Data/Dev/S1.API/S1.API.csproj",
+		"/C/ciztek.git/ffc/Code/FFC.Shopify/FFC.Shopify.Common/Logger.cs",
+		"/C/ciztek.git/ffc/Code/FFC.Shopify/FFC.Shopify.Common/Config.cs",
+		"/C/Program Files (x86)/Microsoft SQL Server/140/Tools/Binn/ManagementStudio/ssms.pkgundef",
+		"/C/ciztek.git/ffc/Code/FFC.Shopify/Logs/20180103/ShopifyDataImporter.20180103.log",
+		"/C/ciztek.git/ffc/.gitignore",
+		"/C/Users/e_cis/Downloads/SQL Server 2012 Feature Pack Instructions.txt",
+		"/C/ciztek.git/ffc/.gitattributes",
+		"/C/ciztek.git/ffc/Docs/Keys.txt",
+		"/C/ciztek.git/ffc/Code/FFC.Shopify/Logs/20171231/ShopifyDataImporter.20171231.log",
+		"/C/ciztek.git/ffc/Code/FFC.Shopify/Logs/20171230/ShopifyDataImporter.20171230.log",
+		"/C/wtec.git/FFC/Dev/FFC.Tools/FFC.Tools/BfSqlClient.cs",
+		"/C/wtec.git/FFC/Dev/FFC.Tools/FFC.Tools/App.config",
+		"/C/wtec.git/NationwideExchange/Dev/VendorTools/app.config",
+		"/C/Users/e_cis/Downloads/Shipment 726539 Brad's home entertainment 3227177.csv",
+		"/C/Users/e_cis/Downloads/OrderDetails_594_20171206.xml",
+		"/C/Users/e_cis/Downloads/20171206072552.OrderConfirm20171206_S1754481.xml",
+		"/C/Users/e_cis/Downloads/buyfabrics_googleproducts/buyfabrics_googleproducts.txt",
+		"/C/Users/e_cis/Downloads/buyfabrics_googleproducts (1)/buyfabrics_googleproducts.txt",
+		"/C/Users/e_cis/AppData/Local/Temp/Temp1_buyfabrics_googleproducts.zip/buyfabrics_googleproducts.txt",
+		"/C/Users/e_cis/OneDrive/Ciztek/personal.txt",
+		"/C/Users/e_cis/OneDrive/Ciztek/M_Bday_2016.txt",
+		"/C/Users/e_cis/Desktop/itemlist20171116105641.txt",
+		"/C/Users/e_cis/Downloads/SellbriteProducts_20171108015514.csv",
+		"/C/wtec.git/FFC/Docs/ffc_keys.txt",
+		"/C/Users/e_cis/Downloads/test.csv",
+		"/C/Users/e_cis/Downloads/product20171005042139.txt",
+		"/C/Users/e_cis/OneDrive/WTEC/NewCo/DataFeeds/Whilrpool_ProductData.xml",
+		"/C/Users/e_cis/OneDrive/WTEC/NewCo/DataFeeds/Electrolux_ProductData.xml",
+		"/C/Users/e_cis/Desktop/inventoryFeed20170924083436.txt",
+		"/C/Users/e_cis/AppData/Local/Temp/Temp1_US_FlatFile_Dealers_20170922.zip/US_FlatFile_Dealers/FlatFile_US_Dealers_EN.xml"
+	],
+	"find":
+	{
+		"height": 40.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"\\n",
+			"xdt:Transform=\"Replace\" xdt:Locator=\"Match\\(key\\)\"",
+			"\\n",
+			"\\n\\n",
+			"\\n",
+			" ",
+			"\\n",
+			"\"$@\"",
+			"\\n",
+			"Case \"[A-z]\" : Return ",
+			",",
+			"\\n",
+			"\t",
+			"\\t",
+			"T4001ES",
+			"\\n",
+			"EI32AR80QS",
+			"3511862",
+			"9750199",
+			"\\n",
+			"22CV241-W",
+			"      ",
+			"\\n",
+			"'",
+			"\\n"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": true,
+		"replace_history":
+		[
+			",",
+			"",
+			"','",
+			"\\n",
+			",",
+			"', '",
+			"",
+			",",
+			"','",
+			",",
+			"",
+			"', '",
+			",",
+			"', '",
+			", '' ",
+			", ''",
+			",",
+			"','",
+			"",
+			"','",
+			"\",\\n\"",
+			"\"",
+			"','",
+			",",
+			"','"
+		],
+		"reverse": false,
+		"show_context": true,
+		"use_buffer2": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"selected": 1,
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "index.htm",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1961,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/HTML/HTML.sublime-syntax",
+							"word_wrap": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "/C/wtec.git/MTG/Site/MTG.SPA/MTG.SPA/Views/Home/Index.cshtml",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 2870,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								521,
+								415
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/HTML/HTML.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"type": "text"
+				},
+				{
+					"buffer": 2,
+					"file": "/C/wtec.git/MTG/Site/MTG.SPA/MTG.SPA/Content/Site.less",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 5279,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								655,
+								655
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Text/Plain text.tmLanguage"
+						},
+						"translation.x": 0.0,
+						"translation.y": 224.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 2,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 30.0
+	},
+	"input":
+	{
+		"height": 0.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"pinned_build_system": "",
+	"project": "mtg-2.sublime-project",
+	"replace":
+	{
+		"height": 72.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": true,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 188.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
