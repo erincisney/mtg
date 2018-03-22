@@ -2,7 +2,7 @@
   font-family: 'AvenirStd45Bold';
   src: url('/fonts/Avenir_STD45Book.eot'); /* IE9 Compat Modes */
   src: url('/fonts/Avenir_STD45Book.woff2') format('woff2'), /* Super Modern Browsers */
-       url('/fonts/Avenir_STD45Book.woff') format('woff'); /* Pretty Modern Browsers */
+  url('/fonts/Avenir_STD45Book.woff') format('woff'); /* Pretty Modern Browsers */
 }
 
 body {
@@ -87,24 +87,37 @@ h1, #Title > div {
 }
 
 nav {
-
 }
 
-nav ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  text-align: right;
-  float: right;
-}
-
-  nav ul li {
-    display: inline-block;
-    padding-left: 10px;
-    font-size: 3em;
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: right;
+    float: right;
   }
+
+    nav ul li {
+      display: inline-block;
+      padding-left: 10px;
+      font-size: 3em;
+    }
 
 .content-container {
   padding: 35px 0;
-  margin: 15px 0;
+  margin: 15px 0 0 0;
+}
+
+  .pink {
+    background-color: #F8BCCD;
+  }
+
+.inner-content {
+  margin: 0;
+  padding: 0 5%;
+}
+
+footer {
+  padding: 50px 0;
+  background: #fff;
 }

@@ -19,24 +19,6 @@
 				"encoding": "UTF-8 with BOM",
 				"line_ending": "Windows"
 			}
-		},
-		{
-			"file": "/C/wtec.git/MTG/Site/MTG.SPA/MTG.SPA/Views/Home/Index.cshtml",
-			"settings":
-			{
-				"buffer_size": 2870,
-				"encoding": "UTF-8 with BOM",
-				"line_ending": "Windows"
-			}
-		},
-		{
-			"file": "/C/wtec.git/MTG/Site/MTG.SPA/MTG.SPA/Content/Site.less",
-			"settings":
-			{
-				"buffer_size": 5279,
-				"encoding": "UTF-8 with BOM",
-				"line_ending": "Windows"
-			}
 		}
 	],
 	"build_system": "",
@@ -123,6 +105,9 @@
 	],
 	"file_history":
 	[
+		"/C/wtec.git/MTG/Site/MTG.SPA/MTG.SPA/Views/Home/Index.cshtml",
+		"/C/wtec.git/MTG/Site/MTG.SPA/MTG.SPA/Content/Site.less",
+		"/C/www/NmgExchange/ftproot/CapitolSales/in/inventoryFeed20180312011552.txt",
 		"/C/wtec.git/MTG/Site/MTG.2/mtg-2.sublime-project",
 		"/C/Windows/System32/drivers/etc/hosts",
 		"/C/ciztek.git/ffc/Docs/ShopifyCredentials.txt",
@@ -247,10 +232,7 @@
 		"/C/wtec.git/FFC/Docs/ffc_keys.txt",
 		"/C/Users/e_cis/Downloads/test.csv",
 		"/C/Users/e_cis/Downloads/product20171005042139.txt",
-		"/C/Users/e_cis/OneDrive/WTEC/NewCo/DataFeeds/Whilrpool_ProductData.xml",
-		"/C/Users/e_cis/OneDrive/WTEC/NewCo/DataFeeds/Electrolux_ProductData.xml",
-		"/C/Users/e_cis/Desktop/inventoryFeed20170924083436.txt",
-		"/C/Users/e_cis/AppData/Local/Temp/Temp1_US_FlatFile_Dealers_20170922.zip/US_FlatFile_Dealers/FlatFile_US_Dealers_EN.xml"
+		"/C/Users/e_cis/OneDrive/WTEC/NewCo/DataFeeds/Whilrpool_ProductData.xml"
 	],
 	"find":
 	{
@@ -335,7 +317,7 @@
 	"groups":
 	[
 		{
-			"selected": 1,
+			"selected": 0,
 			"sheets":
 			[
 				{
@@ -364,63 +346,7 @@
 						"translation.y": 0.0,
 						"zoom_level": 1.0
 					},
-					"stack_index": 1,
-					"type": "text"
-				},
-				{
-					"buffer": 1,
-					"file": "/C/wtec.git/MTG/Site/MTG.SPA/MTG.SPA/Views/Home/Index.cshtml",
-					"semi_transient": false,
-					"settings":
-					{
-						"buffer_size": 2870,
-						"regions":
-						{
-						},
-						"selection":
-						[
-							[
-								521,
-								415
-							]
-						],
-						"settings":
-						{
-							"syntax": "Packages/HTML/HTML.sublime-syntax"
-						},
-						"translation.x": 0.0,
-						"translation.y": 0.0,
-						"zoom_level": 1.0
-					},
 					"stack_index": 0,
-					"type": "text"
-				},
-				{
-					"buffer": 2,
-					"file": "/C/wtec.git/MTG/Site/MTG.SPA/MTG.SPA/Content/Site.less",
-					"semi_transient": false,
-					"settings":
-					{
-						"buffer_size": 5279,
-						"regions":
-						{
-						},
-						"selection":
-						[
-							[
-								655,
-								655
-							]
-						],
-						"settings":
-						{
-							"syntax": "Packages/Text/Plain text.tmLanguage"
-						},
-						"translation.x": 0.0,
-						"translation.y": 224.0,
-						"zoom_level": 1.0
-					},
-					"stack_index": 2,
 					"type": "text"
 				}
 			]
