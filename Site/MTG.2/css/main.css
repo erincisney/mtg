@@ -12,6 +12,9 @@ body {
   font-family: 'AvenirStd45Bold', Helvetica, sans-serif;
   font-size: 14px;
   background-color: #ccc;
+  background-image: url("/images/mtg_logo_blue.png");
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 #MainBody {
@@ -46,6 +49,14 @@ h2 {
   z-index: 10;
   color: #D6F1FB;
 }
+
+  h2.pink {
+    color: #F8BCCD;
+  }
+
+  h2.yellow {
+    color: #EDF4CC;
+  }
 
   h2:before {
     content: attr(title);
@@ -86,35 +97,41 @@ h1, #Title > div {
   font-size: 4.8em;
 }
 
-nav {
-}
-
   nav ul {
     list-style: none;
     margin: 0;
+    margin-right: 10px;
     padding: 0;
     text-align: right;
-    float: right;
   }
 
     nav ul li {
       display: inline-block;
       padding-left: 10px;
-      font-size: 3em;
+      font-size: 2.6em;
     }
 
 .content-container {
-  padding: 35px 0;
-  margin: 15px 0 0 0;
+  padding: 45px 0;
+  margin: 0;
 }
 
-  .pink {
-    background-color: #F8BCCD;
-  }
+div.pink {
+  background-color: #F8BCCD;
+}
+
+div.blue {
+  background-color: #CCD7EB;
+}
+
+div.yellow {
+  background-color: #EDF4CC;
+}
 
 .inner-content {
   margin: 0;
   padding: 0 5%;
+  font-size: 1.2em;
 }
 
 footer {

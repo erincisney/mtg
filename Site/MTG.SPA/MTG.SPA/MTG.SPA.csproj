@@ -21,6 +21,7 @@
     <IISExpressWindowsAuthentication />
     <IISExpressUseClassicPipelineMode />
     <UseGlobalApplicationHostFile />
+    <Use64BitIISExpress />
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <DebugSymbols>true</DebugSymbols>
@@ -147,6 +148,7 @@
     <Content Include="Images\google-play-logo.png" />
     <Content Include="Images\link-badge-itunes.png" />
     <Content Include="Images\MTG_outlines.png" />
+    <Content Include="Images\MTG_room.jpg" />
     <Content Include="Images\MTG_tricolor.png" />
     <Content Include="Images\spotify-logo.png" />
     <Content Include="Scripts\Controllers\LandingPageController.js" />
@@ -171,6 +173,7 @@
     <Content Include="Fonts\Avenir_STD45Book.woff2" />
     <None Include="Properties\PublishProfiles\Default.pubxml" />
     <Content Include="Views\Page\Reel.cshtml" />
+    <Content Include="Views\Page\Epk.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Models\" />
