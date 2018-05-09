@@ -144,11 +144,15 @@
     <Content Include="Global.asax" />
     <Content Include="Content\Site.less" />
     <Content Include="Images\amazon-logo.png" />
+    <Content Include="Images\band\MTG_AlleyBlur.jpg" />
+    <Content Include="Images\band\MTG_AlleyComposit.jpg" />
+    <Content Include="Images\band\MTG_WallFront.jpg" />
+    <Content Include="Images\band\MTG_WallSide.jpg" />
     <Content Include="Images\BlackBoxVidStill.jpg" />
     <Content Include="Images\google-play-logo.png" />
     <Content Include="Images\link-badge-itunes.png" />
     <Content Include="Images\MTG_outlines.png" />
-    <Content Include="Images\MTG_room.jpg" />
+    <Content Include="Images\band\MTG_room.jpg" />
     <Content Include="Images\MTG_tricolor.png" />
     <Content Include="Images\spotify-logo.png" />
     <Content Include="Scripts\Controllers\LandingPageController.js" />
@@ -204,7 +208,7 @@
     <VisualStudio>
       <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
         <WebProjectProperties>
-          <UseIIS>False</UseIIS>
+          <UseIIS>True</UseIIS>
           <AutoAssignPort>True</AutoAssignPort>
           <DevelopmentServerPort>58262</DevelopmentServerPort>
           <DevelopmentServerVPath>/</DevelopmentServerVPath>
