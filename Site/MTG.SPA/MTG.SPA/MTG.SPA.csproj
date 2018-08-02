@@ -176,6 +176,7 @@
     <Content Include="Fonts\Avenir_STD45Book.ttf" />
     <Content Include="Fonts\Avenir_STD45Book.woff" />
     <Content Include="Fonts\Avenir_STD45Book.woff2" />
+    <Content Include="Files\MeetTheGiant_VinylRelease.pdf" />
     <None Include="Properties\PublishProfiles\Default.pubxml" />
     <Content Include="Views\Page\Reel.cshtml" />
     <Content Include="Views\Page\Epk.cshtml" />
