@@ -1,4 +1,5 @@
-﻿using System;
+﻿using JavaScriptEngineSwitcher.Core;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Web;
@@ -15,6 +16,7 @@ namespace MTG.SPA
             AreaRegistration.RegisterAllAreas();
             FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);
             RouteConfig.RegisterRoutes(RouteTable.Routes);
+            JsEngineSwitcherConfig.Configure(JsEngineSwitcher.Current);
             BundleConfig.RegisterBundles(BundleTable.Bundles);
         }
     }

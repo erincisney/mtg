@@ -20,7 +20,7 @@ namespace MTG.SPA
         {
             var bundle = new StyleBundle("~/Content/css");
             bundle.Include("~/Content/Site.less");
-            bundle.Transforms.Add(new CssTransformer());
+            bundle.Transforms.Add(new StyleTransformer());
             bundle.Transforms.Add(new CssMinify());
             bundles.Add(bundle);
         }    
