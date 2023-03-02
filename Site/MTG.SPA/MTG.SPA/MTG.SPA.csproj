@@ -134,6 +134,7 @@
     <Content Include="Global.asax" />
     <Content Include="Content\Site.less" />
     <Content Include="Images\amazon-logo.png" />
+    <Content Include="Images\apple_music.png" />
     <Content Include="Images\band\MTG_AlleyBlur.jpg" />
     <Content Include="Images\band\MTG_AlleyComposit.jpg" />
     <Content Include="Images\band\MTG_WallFront.jpg" />
@@ -146,6 +147,7 @@
     <Content Include="Images\band\MTG_room.jpg" />
     <Content Include="Images\MTG_tricolor.png" />
     <Content Include="Images\spotify-logo.png" />
+    <Content Include="Images\youtube_logo.png" />
     <Content Include="Scripts\Controllers\LandingPageController.js" />
     <None Include="Scripts\jquery-3.6.3.intellisense.js" />
     <Content Include="Scripts\jquery-3.6.3.js" />
