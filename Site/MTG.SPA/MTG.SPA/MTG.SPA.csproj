@@ -140,6 +140,9 @@
     <Content Include="Images\band\MTG_WallFront.jpg" />
     <Content Include="Images\band\MTG_WallSide.jpg" />
     <Content Include="Images\band\MTG_PinkSwamp.jpg" />
+    <Content Include="Images\band\shoncobbs\MTG-bw-13.jpg" />
+    <Content Include="Images\band\shoncobbs\MTG-bw-7.jpg" />
+    <Content Include="Images\band\shoncobbs\MTG-bw-9.jpg" />
     <Content Include="Images\BlackBoxVidStill.jpg" />
     <Content Include="Images\google-play-logo.png" />
     <Content Include="Images\link-badge-itunes.png" />
