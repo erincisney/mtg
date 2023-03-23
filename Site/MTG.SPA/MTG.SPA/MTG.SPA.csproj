@@ -149,6 +149,7 @@
     <Content Include="Images\MTG_outlines.png" />
     <Content Include="Images\band\MTG_room.jpg" />
     <Content Include="Images\MTG_tricolor.png" />
+    <Content Include="Images\MTG_tricolor_gold.png" />
     <Content Include="Images\spotify-logo.png" />
     <Content Include="Images\youtube_logo.png" />
     <Content Include="Scripts\Controllers\LandingPageController.js" />
