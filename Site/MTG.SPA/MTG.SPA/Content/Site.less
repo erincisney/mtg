@@ -2,6 +2,7 @@
 @grey: #757575;
 @secondary-color: #ad6d1a;
 @big-font: 1.8em;
+@gold: #CAAA6F;
 
 @font-face {
   font-family: 'AvenirStd45Bold';
@@ -28,7 +29,7 @@ body {
 }
 
 header {
-  margin-bottom: 30px;
+  /*margin-bottom: 30px;*/
 
   #logo {
     float: left;
@@ -90,7 +91,7 @@ header {
         padding-left: 15px;
 
         a {
-          color: @black;
+          color: @gold;
           text-decoration: none;
           font-size: 2em;
 
@@ -144,7 +145,8 @@ header {
 #Content {
   width: 75%;
   margin: auto;
-  padding-left: 103px;
+  /*padding-left: 103px;*/
+  position: relative;
 
   h1 {
     font-size: 4em;
@@ -159,7 +161,25 @@ header {
   }
 
   .content-body {
+
   }
+}
+
+#ContentTransparency {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  /*background-color: @gold;*/
+  background: rgb(0,0,0);
+  background: linear-gradient(90deg, transparent 10%, @gold 50%, transparent 90%);
+  opacity: 35%;
+  z-index: 1;
+}
+
+#ContentOverlay {
+  position: relative;
+  z-index: 10;
+  padding-top: 50px;
 }
 
 .content-section {
@@ -356,6 +376,10 @@ dl {
   body {
     background-image: none;
     color: @black;
+  }
+
+  #ContentTransparency {
+    display: none;
   }
 
   .bandcamp-embed-frame {
