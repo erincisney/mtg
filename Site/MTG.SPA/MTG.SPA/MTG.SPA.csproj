@@ -154,9 +154,12 @@
     <Content Include="Images\MTG_tricolor_gold.png" />
     <Content Include="Images\MTG_tricolor_revolting.png" />
     <Content Include="Images\spotify-logo.png" />
+    <Content Include="Images\WAR\revoltingalbumcoversquare.png" />
     <Content Include="Images\youtube_logo.png" />
     <Content Include="Scripts\Controllers\LandingPageController.js" />
     <Content Include="Files\MTG_WeAreRevolting_PressRelease_20230427.pdf" />
+    <Content Include="Files\mtg_logos.zip" />
+    <Content Include="Files\MeetTheGiant_15thAnniversary.pdf" />
     <None Include="Scripts\jquery-3.6.3.intellisense.js" />
     <Content Include="Scripts\jquery-3.6.3.js" />
     <Content Include="Scripts\jquery-3.6.3.min.js" />
